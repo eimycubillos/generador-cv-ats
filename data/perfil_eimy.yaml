@@ -1,6 +1,6 @@
 # Perfil base de Eimy Cubillos (única fuente de verdad del generador). Todo lo que sale en un CV sale de este archivo.
 nombre: "Eimy Mariana Cubillos Agredo"
-contacto: {correo: "eimymarianacubillosagredo@gmail.com", linkedin: "linkedin.com/in/eimy-mariana-cubillos-agredo-960832191", github: "github.com/eimycubillos", ciudad: "Bogotá, Colombia"}
+contacto: {correo: "eimymarianacubillosagredo@gmail.com", linkedin: "linkedin.com/in/eimy-cubillos-960832191", github: "github.com/eimycubillos", ciudad: "Bogotá, Colombia"}
 titulos:                      # el título del CV es genérico según el tipo de vacante (nunca lleva el cargo ni la empresa)
   datos: "Analista de Datos"
   seguros: "Analista de Datos · Sector Asegurador"
