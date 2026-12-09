@@ -1,0 +1,6 @@
+EMPRESA: Logística Nova
+CARGO: Analista Supply Chain
+SALARIO: 6000000
+LINK: https://example.com/vacante-04
+Analista supply chain con 5 años de experiencia. SAP, Tableau, SQL y Excel avanzado. Planeación de demanda, inventarios, indicadores logísticos.
+Ingeniería industrial. Inglés C1 avanzado. Liderazgo y proactividad.

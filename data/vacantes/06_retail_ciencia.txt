@@ -1,0 +1,6 @@
+EMPRESA: Retail Plaza
+CARGO: Científico de Datos Junior
+SALARIO: 5000000
+LINK: https://example.com/vacante-06
+Científico de datos junior. Python avanzado, machine learning, estadística, R y SQL. Modelos predictivos y experimentación.
+Maestría en estadística o ciencias de datos. Inglés avanzado. 4 años de experiencia. Liderazgo.

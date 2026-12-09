@@ -1,0 +1,6 @@
+EMPRESA: Aseguradora Pacífico
+CARGO: Analista de Riesgos Operativos
+SALARIO: 4600000
+LINK: https://example.com/vacante-07
+Analista de riesgos operativos con 5 años de experiencia en seguros. SQL avanzado, Python avanzado y Power BI avanzado. Reportes de indicadores, validación de datos, automatización, modelos predictivos y seguimiento de cartera.
+Administración, economía o carreras afines. Inglés B2. Comunicación y liderazgo.

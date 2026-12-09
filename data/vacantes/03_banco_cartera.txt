@@ -1,0 +1,6 @@
+EMPRESA: Banco Meridiano
+CARGO: Analista de Cartera
+SALARIO: 4200000
+LINK: https://example.com/vacante-03
+Analista de cartera con 3 años de experiencia. Excel avanzado, SQL avanzado y Power BI avanzado. Conciliación, reportes, seguimiento de cartera, validación de datos y modelos predictivos de mora.
+Administración, economía o carreras afines. Inglés B2. Orden y trabajo en equipo.

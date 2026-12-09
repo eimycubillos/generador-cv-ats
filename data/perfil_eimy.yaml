@@ -1,0 +1,58 @@
+# Perfil base de Eimy Cubillos (única fuente de verdad del generador). Todo lo que sale en un CV sale de este archivo.
+nombre: "Eimy Mariana Cubillos Agredo"
+contacto: {correo: "eimymarianacubillosagredo@gmail.com", linkedin: "linkedin.com/in/eimy-mariana-cubillos-agredo-960832191", github: "github.com/eimycubillos", ciudad: "Bogotá, Colombia"}
+titulos:                      # el título del CV es genérico según el tipo de vacante (nunca lleva el cargo ni la empresa)
+  datos: "Analista de Datos"
+  seguros: "Analista de Datos · Sector Asegurador"
+  finanzas: "Analista Financiero y de Datos"
+  operaciones: "Analista de Operaciones y Datos"
+perfiles:
+  datos: "Profesional en Administración de Empresas con más de 5 años de experiencia en análisis de datos, reportería y KPIs, optimización de procesos y validación de datos en los sectores financiero y asegurador."
+  seguros: "Analista con experiencia en operaciones de seguros generales (Property, Casualty y Marine): pre-cotización de ~250 pólizas mensuales para 9 países de Latinoamérica y validación de un modelo de Machine Learning para automatizar la cotización."
+  finanzas: "Profesional con experiencia en análisis de créditos de libranza, validación de información y construcción de reportes y KPIs para la toma de decisiones en los sectores financiero y asegurador."
+  operaciones: "Analista orientada a la mejora continua: optimización de flujos de validación, reducción de inconsistencias y reportes de seguimiento en entornos corporativos multinacionales."
+anios_experiencia: {total: 5.5, datos: 3.8, seguros: 3.8}
+educacion: {titulo: "Administración de Empresas", area: "administracion de empresas", institucion: "Fundación Universitaria del Área Andina"}
+idiomas: {ingles: "B2", espanol: "Nativo"}
+herramientas: {excel: avanzado, power bi: basico, sql: basico, python: basico, power query: intermedio, google sheets: intermedio}
+funciones: [dashboards, reportes, validacion de datos, conciliacion, automatizacion]
+habilidades_blandas: [comunicacion, trabajo en equipo]
+experiencia:
+  - empresa: "Connect Support / Chubb"
+    cargo: "Analista Operativa de Datos"
+    inicio: "2024-10"
+    fin: "2026-10"
+    logros:
+      - {texto: "Brindé soporte a corredores en el ciclo de vida de pólizas de seguros generales (Property, Casualty y Marine), precotizando ~250 pólizas mensuales para Brasil, Colombia, México, Chile, Argentina, Perú, Ecuador, Panamá y Puerto Rico bajo un ANS de respuesta de 6 horas.", tags: [validacion de datos]}
+      - {texto: "Reduje en 50% el tiempo de revisión por caso (de 1 hora a 30 minutos) al optimizar el flujo de trabajo de validación en los aplicativos del proceso.", tags: [validacion de datos, automatizacion]}
+      - {texto: "Aseguré la exactitud de la información de las pólizas al validar la documentación de los corredores con criterios de calidad de suscripción antes de su registro en los sistemas de la compañía.", tags: [validacion de datos]}
+      - {texto: "Reduje en 55% las inconsistencias por lote diario (de 11 a 5 casos) al implementar reportes de seguimiento y ajustes continuos al proceso.", tags: [reportes, validacion de datos]}
+      - {texto: "Contribuí a la automatización del proceso regional de cotización al validar los resultados del modelo de Machine Learning y aportar criterios de negocio para su ajuste y reentrenamiento.", tags: [automatizacion, machine learning]}
+  - empresa: "AXA Colpatria"
+    cargo: "Analista Administrativo II – ARL"
+    inicio: "2022-06"
+    fin: "2024-04"
+    logros:
+      - {texto: "Gestioné más de 300 requerimientos administrativos y operativos mensuales, manteniendo un índice de resolución superior al 95%.", tags: []}
+      - {texto: "Optimicé procesos de gestión técnica en ARL implementando y haciendo seguimiento a proyectos de mejora, reduciendo los tiempos de respuesta del área.", tags: []}
+      - {texto: "Coordiné la certificación de pruebas y el seguimiento preventivo en los aplicativos AS400 y ATHENTO, asegurando estándares de calidad.", tags: [validacion de datos]}
+      - {texto: "Contribuí a la construcción y monitoreo de KPIs del área para la toma de decisiones estratégicas basadas en datos.", tags: [reportes, dashboards]}
+  - empresa: "Cristovision"
+    cargo: "Agente de Contact Center"
+    inicio: "2021-09"
+    fin: "2022-05"
+    logros:
+      - {texto: "Alcancé un cumplimiento del 95% en metas comerciales mensuales de forma consistente, posicionándome entre los agentes de mayor rendimiento.", tags: []}
+  - empresa: "Metálicas Vega"
+    cargo: "Asistente Administrativa"
+    inicio: "2020-04"
+    fin: "2021-01"
+    logros:
+      - {texto: "Implementé un sistema de gestión de bases de datos para reportería, reduciendo el tiempo de elaboración de informes en Power BI.", tags: [reportes, dashboards, power bi]}
+      - {texto: "Reorganicé el sistema de archivo documental, mejorando el acceso a información clave para la toma de decisiones estratégicas.", tags: []}
+  - empresa: "Banco Popular"
+    cargo: "Auxiliar Contable"
+    inicio: "2019-12"
+    fin: "2020-04"
+    logros:
+      - {texto: "Analicé aproximadamente 45 créditos de libranza semanales en plataformas especializadas (webcnl, Sofía, OnBase, Concilia), apoyando decisiones financieras con datos precisos.", tags: [conciliacion]}

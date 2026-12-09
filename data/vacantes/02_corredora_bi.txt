@@ -1,0 +1,6 @@
+EMPRESA: Corredora Horizonte
+CARGO: Analista BI
+SALARIO: 5500000
+LINK: https://example.com/vacante-02
+Analista BI con 3 años de experiencia. Power BI, DAX, SQL y Python. Construir dashboards, automatización de reportes y modelado de datos.
+Administración, economía o carreras afines. Inglés B2 requerido. Proactividad y comunicación.

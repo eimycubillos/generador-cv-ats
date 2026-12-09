@@ -1,0 +1,6 @@
+EMPRESA: Seguros Cordillera
+CARGO: Analista de Suscripción
+SALARIO: 4500000
+LINK: https://example.com/vacante-05
+Analista de suscripción con 2 años de experiencia en seguros. Excel avanzado, SQL y Python básico. Validación de datos, reportes, automatización de procesos y seguimiento de cartera.
+Administración, economía o carreras afines. Inglés B1. Orden y comunicación.
