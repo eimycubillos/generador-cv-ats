@@ -1,0 +1,15 @@
+.env
+*.key
+*.pem
+*token*
+secrets*
+CVS_GENERADOS/
+VACANTES_PROCESADAS/
+reportes/
+seguimiento_postulaciones.xlsx
+perfil_real*
+respuestas_base*
+MI_CV_BASE*
+perfil_maestro*
+__pycache__/
+.ipynb_checkpoints/
