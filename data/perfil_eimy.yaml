@@ -14,7 +14,7 @@ perfiles:
 anios_experiencia: {total: 5.5, datos: 3.8, seguros: 3.8}
 educacion: {titulo: "Administración de Empresas", area: "administracion de empresas", institucion: "Fundación Universitaria del Área Andina"}
 idiomas: {ingles: "B2", espanol: "Nativo"}
-herramientas: {excel: avanzado, power bi: basico, sql: basico, python: basico, power query: intermedio, google sheets: intermedio}
+herramientas: {excel: avanzado, power bi: intermedio, sql: intermedio, python: intermedio, power query: intermedio, google sheets: intermedio}
 funciones: [dashboards, reportes, validacion de datos, conciliacion, automatizacion]
 habilidades_blandas: [comunicacion, trabajo en equipo]
 experiencia:
