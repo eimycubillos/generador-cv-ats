@@ -37,13 +37,13 @@ Para probar con otra oferta, agrega un `.txt` en `data/vacantes/` con la cabecer
 ## Resultados (7 vacantes de ejemplo)
 | Vacante | Puntaje | Resultado |
 |---|---|---|
-| Analista de Suscripción | 85,5 | ✅ CV generado |
-| Analista de Datos de Seguros | 80,4 | ✅ CV generado |
-| Analista de Cartera | 75,2 | 🟢 Sin CV: la ruta rápida (+6,5) la deja sobre el umbral |
-| Analista BI | 74,9 | 🟢 Sin CV: la ruta rápida (+5,6) la deja sobre el umbral |
-| Analista de Riesgos Operativos | 68,1 | 🟡 Sin CV: requiere estudio (+22,5 con estudio) |
-| Científico de Datos Junior | 33,7 | 🔴 Sin CV: brecha estructural |
-| Analista Supply Chain | 32,6 | 🔴 Sin CV: brecha de experiencia y formación |
+| Analista de Suscripción | 88,6 | ✅ CV generado |
+| Analista de Datos de Seguros | 86,7 | ✅ CV generado |
+| Analista BI | 81,9 | ✅ CV generado |
+| Analista de Cartera | 80,2 | ✅ CV generado |
+| Analista de Riesgos Operativos | 75,6 | 🟢 Sin CV: la ruta rápida (+5,8) la deja sobre el umbral |
+| Científico de Datos Junior | 37,9 | 🔴 Sin CV: brecha estructural |
+| Analista Supply Chain | 35,0 | 🔴 Sin CV: brecha de experiencia y formación |
 
 Ejemplos en `docs/`: [CV generado](docs/ejemplo_CV_generado.pdf), [reporte de brechas](docs/ejemplo_reporte_brechas.md) y [Excel de seguimiento](docs/ejemplo_seguimiento_postulaciones.xlsx).
 
